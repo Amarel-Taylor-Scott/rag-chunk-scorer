@@ -1,15 +1,19 @@
 # rag-chunk-scorer (RAG Chunking and Retrieval Scorer)
 
-> Pure-stdlib Python toolkit for comparing Fixed, Paragraph, and Sentence chunking strategies using TF-IDF / Jaccard scoring and recall@k metrics.
+> Pure-stdlib Python toolkit for comparing Fixed, Paragraph, and Sentence chunking strategies using TF-IDF / Jaccard scoring and `recall@k` metrics calibrated onto a continuous `0-100%` analog confidence scale (`70%` Default Usable Confidence).
 
 ## Core Files
 
-- [README.md](https://github.com/Amarel-Taylor-Scott/rag-chunk-scorer/blob/main/README.md): Chunker comparison, library usage, and CLI benchmark output.
-- [SKILL.md](https://github.com/Amarel-Taylor-Scott/rag-chunk-scorer/blob/main/SKILL.md): Agent skill guide including 70% default usable analog confidence calibration.
-- [ATTRIBUTION_AND_PRIOR_ART.md](https://github.com/Amarel-Taylor-Scott/rag-chunk-scorer/blob/main/ATTRIBUTION_AND_PRIOR_ART.md): Information retrieval foundations (Salton TF-IDF cosine, Jaccard, Recall@k).
+- [README.md](README.md): Chunker comparison, library usage, and CLI benchmark output.
+- [rag_chunk_scorer/](rag_chunk_scorer/): Chunkers, TF-IDF/Jaccard scorers, retriever, synthetic corpus, and CLI runner.
+- [SKILL.md](SKILL.md): Agent skill guide with Python/CLI quickstart and `70%` Default Usable Confidence analog calibration.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Information retrieval foundations (Salton TF-IDF cosine, Jaccard, `recall@k`).
+- [LICENSE](LICENSE): MIT license.
 
-## Multi-Silo Org Brain Ecosystem
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
 
-- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator, 0-100 analog contention engine, and MCP server.
-- [rag-chunk-ranker](https://github.com/Amarel-Taylor-Scott/rag-chunk-ranker) and [indextune](https://github.com/Amarel-Taylor-Scott/indextune): Lexical BM25 and index auto-tuning companions.
-- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain and [Analog Context Grader](https://app.teleionlabs.com/grader).
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog confidence/contention engine, and MCP server.
+- [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive browser playground for multi-silo `0-100` analog confidence.
+- [GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain): Reference walkthrough of multi-silo CodeGraph, DocGraph, and RAG fusion.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Live `0-100%` analog confidence and epistemic contention grader (`70%` Default Usable Confidence).
+- [Teleion Labs Pricing & Plans](https://teleionlabs.com/pricing): Hosted remote MCP Multi-Silo Org Brain plans.
