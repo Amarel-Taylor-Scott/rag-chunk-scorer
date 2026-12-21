@@ -1,0 +1,15 @@
+# rag-chunk-scorer (RAG Chunking and Retrieval Scorer)
+
+> Pure-stdlib Python toolkit for comparing Fixed, Paragraph, and Sentence chunking strategies using TF-IDF / Jaccard scoring and recall@k metrics.
+
+## Core Files
+
+- [README.md](https://github.com/Amarel-Taylor-Scott/rag-chunk-scorer/blob/main/README.md): Chunker comparison, library usage, and CLI benchmark output.
+- [SKILL.md](https://github.com/Amarel-Taylor-Scott/rag-chunk-scorer/blob/main/SKILL.md): Agent skill guide including 70% default usable analog confidence calibration.
+- [ATTRIBUTION_AND_PRIOR_ART.md](https://github.com/Amarel-Taylor-Scott/rag-chunk-scorer/blob/main/ATTRIBUTION_AND_PRIOR_ART.md): Information retrieval foundations (Salton TF-IDF cosine, Jaccard, Recall@k).
+
+## Multi-Silo Org Brain Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator, 0-100 analog contention engine, and MCP server.
+- [rag-chunk-ranker](https://github.com/Amarel-Taylor-Scott/rag-chunk-ranker) and [indextune](https://github.com/Amarel-Taylor-Scott/indextune): Lexical BM25 and index auto-tuning companions.
+- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain and [Analog Context Grader](https://app.teleionlabs.com/grader).

@@ -88,6 +88,13 @@ test_rag_chunk_scorer.py
 README.md
 ```
 
+## Analog 0-100 Calibration and Multi-Silo Org Brain Integration
+
+- Track chunker `recall@k` and retrieval similarity continuously on a `0-100` scale (`70%` default usable confidence floor for non-contested silo retrieval) before promoting a chunking configuration into a Multi-Silo Org Brain.
+- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** (MIT): Pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog contention engine, RFC 8785 JCS delta sync, and STDIO/HTTP MCP server.
+- **[Teleion Labs](https://teleionlabs.com/)**: Free hosted remote MCP Org Brain with vector search, knowledge graphs, and interactive [Analog Context Grader](https://app.teleionlabs.com/grader).
+- See [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md) for agent integration and academic citations.
+
 ## License
 
 MIT
