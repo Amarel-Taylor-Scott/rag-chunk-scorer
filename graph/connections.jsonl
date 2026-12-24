@@ -1,0 +1,14 @@
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/README.md#features", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/README.md#install", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/README.md#run-tests", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/SKILL.md", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/rag_chunk_scorer", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/rag_chunk_scorer/__init__.py", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/rag_chunk_scorer/chunkers.py", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/rag_chunk_scorer/cli.py", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/rag_chunk_scorer/data.py", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/rag_chunk_scorer/retriever.py", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/rag_chunk_scorer/scorers.py", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rag-chunk-scorer/test_rag_chunk_scorer.py", "to": "github:Amarel-Taylor-Scott/rag-chunk-scorer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
